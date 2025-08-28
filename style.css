@@ -1,0 +1,121 @@
+/* style.css */
+
+body {
+    background: linear-gradient(to right, #1e293b, #0f172a);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mobile-phone {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.mockup-phone {
+    background: #111827;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    width: 350px;
+    overflow: hidden;
+}
+
+.mockup-phone-display {
+    padding: 20px;
+    text-align: center;
+}
+
+.search-heading p {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #fbbf24; /* amber */
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.search-container input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #fbbf24;
+    color: black;
+}
+
+.predict_button {
+    padding: 10px 15px;
+    border: none;
+    background: #f59e0b;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.predict_button:hover {
+    background: #d97706;
+}
+
+.result_data_div {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fbbf24;
+}
+
+.result_div {
+    background: rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.result_div p {
+    margin: 5px 0;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.result {
+    color: #38bdf8; /* cyan */
+    margin-left: 5px;
+}
+
+.a_class_heading {
+    font-weight: bold;
+    margin-top: 15px;
+    display: block;
+    color: #fbbf24;
+}
+
+.list_nav {
+    margin: 10px;
+}
+
+.a_class {
+    display: block;
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 5px 0;
+    transition: 0.2s;
+}
+
+.a_class:hover {
+    color: #fbbf24;
+    text-decoration: underline;
+}
+
+.terms {
+    font-size: 0.8rem;
+    margin-top: 15px;
+    color: #9ca3af;
+}
